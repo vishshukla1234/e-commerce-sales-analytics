@@ -146,4 +146,4 @@ AOV = DIVIDE(SUM(Details[Amount]), DISTINCTCOUNT(Orders[Order ID]))
 ## Author
 
 **Your Name**
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/vishshukla1234)
+[LinkedIn]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/vishal-shukla-986016348/)) | [GitHub](https://github.com/vishshukla1234)
