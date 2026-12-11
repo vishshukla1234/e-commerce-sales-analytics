@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyzes e-commerce sales and profit across states, product categories, customers, payment modes and time periods. It is built from two related CSV datasets (Orders and Details).
 
-![Dashboard Preview](Screenshot%202026-12-11%20231433.png)
+![Dashboard Preview](dashboard.png)
 
 ---
 
